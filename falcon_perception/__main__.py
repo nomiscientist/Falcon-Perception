@@ -4,6 +4,7 @@
 ``python -m falcon_perception`` — print package info and available model variants.
 """
 
+import utils.session
 from falcon_perception import ModelArgs, get_model_args
 
 
